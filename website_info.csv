@@ -142,3 +142,4 @@ Url,Name,Description,Tag
 "https://jellyfin.org/","jellyfin","一个开源的媒体管理软件,可以管理硬盘中的音乐,电影,连续剧,并生成照片墙","极客;"
 "https://www.speedrun.com/","SpeedRun","游戏速通网站", "游戏;信息流;在线工具;"
 "https://www.applegamingwiki.com/","AppleGamingWiki","收集macOS能玩的游戏,以及兼容情况","游戏;信息流;"
+"https://theoremos.huggingmath.com/","TheoremOS","开源数学证明工作台。用自然语言写下猜想，让 AI 尝试生成 Lean 证明。可在浏览器里做每日两空挑战，或逐步回放上千行证明，查看每一步的源码与检查结果。","在线工具;AI;"
